@@ -1,4 +1,4 @@
-# MY FAVORITE MOVIE
+# MY FAVORITE MOVIES
 
 **1.Interstellar (Genre: Sci-Fi / Adventure / Drama)**: A film about the adventures of a group of explorers who make use of a newly discovered wormhole to find a new habitable planet.
 
